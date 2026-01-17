@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Colors */
+    --background: 210 20% 98%;
+    /* #F8F9FA */
+    --foreground: 218 23% 23%;
+    /* #2D3748 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 23% 23%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 23% 23%;
+
+    --primary: 16 100% 60%;
+    /* #FF6B35 (Orange-Red) - Converted to HSL approx 16 100 60 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 206 100% 27%;
+    /* #004E89 (Deep Blue) */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222 47% 11.2%;
+
+    --destructive: 346 84% 60%;
+    /* #EE4266 (Coral Red) */
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 164 95% 43%;
+    /* #06D6A0 */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 46 100% 62%;
+    /* #FFD23F */
+    --warning-foreground: 0 0% 0%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 16 100% 60%;
+
+    --radius: 0.75rem;
+    /* 12px Medium-Large default */
+  }
+
+  .dark {
+    --background: 232 27% 14%;
+    /* #1A1A2E */
+    --foreground: 210 40% 98%;
+
+    --card: 232 27% 12%;
+    /* Slightly darker/lighter than bg for card? usually lighter in dark mode or same with border. Lets use same base or slightly elevated */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 232 27% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 16 100% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 206 100% 27%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 32% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 346 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 164 95% 43%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 46 100% 62%;
+    --warning-foreground: 0 0% 0%;
+
+    --border: 217 32% 17%;
+    --input: 217 32% 17%;
+    --ring: 16 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+  }
+}
+
+/* Custom Animation Utilities */
+@layer utilities {
+  .font-mono-numbers {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
