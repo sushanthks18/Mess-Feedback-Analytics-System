@@ -52,7 +52,16 @@ We will host the React app here.
     -   `VITE_API_URL`: (Paste your Backend URL from Step 2, e.g., `https://mess-feedback-api.onrender.com/api`)
         *Note: Do not add trailing slash, but DO add `/api` if your axios client expects it, OR just the base URL.*
         *Check `frontend/src/lib/axios.ts`: It uses `import.meta.env.VITE_API_URL || 'http://localhost:5001/api'`. So set it to the full API path: `https://.../api`.*
-6.  Click **Deploy**.
+6.  **SPA Configuration (Important for Routing)**:
+    -   Ensure your `frontend` directory has a `vercel.json` file to handle Client-Side Routing (so refreshing a page like `/dashboard` doesn't give a 404).
+    -   It should look like this:
+        ```json
+        {
+          "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+        }
+        ```
+    -   If you haven't added this file, add it to your local project, push to GitHub, and Vercel will redeploy.
+7.  Click **Deploy**.
 
 ## 4. Final Configuration
 Once Frontend is deployed:

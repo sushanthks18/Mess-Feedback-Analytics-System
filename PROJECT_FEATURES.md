@@ -81,7 +81,8 @@ The owner interface focuses on actionable insights, menu management, and student
 
 ### 4. **Notice Board System**
 - **Create Notices**: Post announcements about holidays, special feasts, or timing changes.
-- **Notice Types**: Categorize notices (Info, Warning, Success, Alert).
+- **Notice Types**: Categorize notices (Info, Warning, Success, Urgent).
+- **Priority Levels**: Set importance (Low, Medium, High).
 - **Target Audience**: Notices are visible to all students on their dashboard.
 - **Management**: View active notices and delete old ones.
 

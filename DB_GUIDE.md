@@ -1,4 +1,6 @@
-# 🗄️ Database Connection Guide
+# 🗄️ Database Connection Guide (Local Development)
+
+> **Note**: For Production (MongoDB Atlas) setup, please refer to [DEPLOYMENT.md](./DEPLOYMENT.md).
 
 ## 1. Connection Details
 - **Type**: MongoDB (Local)

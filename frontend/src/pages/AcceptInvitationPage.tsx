@@ -17,7 +17,7 @@ const AcceptInvitationPage = () => {
     const token = searchParams.get('token');
 
     const [loading, setLoading] = useState(true);
-    const [verifying, setVerifying] = useState(true);
+
     const [submitting, setSubmitting] = useState(false);
     const [invitationData, setInvitationData] = useState<any>(null);
     const [error, setError] = useState('');
@@ -33,7 +33,7 @@ const AcceptInvitationPage = () => {
         const verifyToken = async () => {
             if (!token) {
                 setError('Invalid invitation link');
-                setVerifying(false);
+
                 setLoading(false);
                 return;
             }
@@ -45,7 +45,7 @@ const AcceptInvitationPage = () => {
             } catch (err: any) {
                 setError(err.response?.data?.message || 'Invalid or expired invitation');
             } finally {
-                setVerifying(false);
+
                 setLoading(false);
             }
         };

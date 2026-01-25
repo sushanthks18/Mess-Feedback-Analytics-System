@@ -5,7 +5,7 @@ import { useThemeStore } from '../store/themeStore';
 import { Button } from '../components/ui/button';
 import { Switch } from '../components/ui/switch';
 import { Label } from '../components/ui/label';
-import { Moon, Sun, Bell, Shield, Lock } from 'lucide-react';
+import { Sun, Bell, Shield, Lock } from 'lucide-react';
 import { toast } from 'sonner';
 
 const SettingsPage = () => {
