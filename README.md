@@ -1,4 +1,5 @@
-# Mess Food Feedback & Analytics System
+# Mess Food Feedback & Analytics System 🚀
+
 
 An advanced full-stack platform for gathering student feedback, analyzing food quality trends, and managing mess menus efficiently.
 
