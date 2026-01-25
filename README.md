@@ -70,5 +70,6 @@ CLOUDINARY_API_SECRET=your_secret
 *(Add screenshots of Dashboard, Feedback Form, and Analytics here)*
 
 ## 📄 License
-MIT License
+Copyright (c) 2026 Sushanth K S. All Rights Reserved.
+This project is proprietary and confidential. Unauthorized copying or distribution is strictly prohibited.
 
